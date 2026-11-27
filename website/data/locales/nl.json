@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Alle rechten voorbehouden.",
     "language": "Taal",
-    "home": "kip start"
+    "home": "kip start",
+    "available_in": "Beschikbaar in de",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — de cold wallet waarmee je met één tik betaalt",
@@ -75,11 +77,21 @@
     "title": "In de app",
     "subtitle": "Donker, kalm en snel te lezen — elk scherm is gemaakt voor één hand.",
     "items": [
-      { "caption": "Maak of importeer een wallet" },
-      { "caption": "Kluis verzegeld met je PIN" },
-      { "caption": "Saldo, tik en kluisadres" },
-      { "caption": "Typ het te ontvangen bedrag" },
-      { "caption": "Houd telefoons samen om te betalen" }
+      {
+        "caption": "Maak of importeer een wallet"
+      },
+      {
+        "caption": "Kluis verzegeld met je PIN"
+      },
+      {
+        "caption": "Saldo, tik en kluisadres"
+      },
+      {
+        "caption": "Typ het te ontvangen bedrag"
+      },
+      {
+        "caption": "Houd telefoons samen om te betalen"
+      }
     ]
   },
   "about": {

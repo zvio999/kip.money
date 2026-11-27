@@ -306,6 +306,7 @@ function repeat_block(string $name, string $addLabel, array $rows, callable $ren
           </div>
           <?php text_field('Apple App Store link', 'stores[apple_url]', $c['stores']['apple_url'], 'url', 'Leave empty to show "Coming soon".'); ?>
           <?php text_field('Google Play link', 'stores[google_url]', $c['stores']['google_url'], 'url', 'Leave empty to show "Coming soon".'); ?>
+          <?php text_field('Chrome Web Store link', 'stores[chrome_url]', $c['stores']['chrome_url'] ?? '', 'url', 'Leave empty to show "Coming soon".'); ?>
         </section>
 
         <section id="p-how" class="card">

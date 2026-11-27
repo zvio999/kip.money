@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "ყველა უფლება დაცულია.",
     "language": "ენა",
-    "home": "kip მთავარი"
+    "home": "kip მთავარი",
+    "available_in": "ხელმისაწვდომია",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — ცივი საფულე, რომლითაც ერთი შეხებით იხდი",

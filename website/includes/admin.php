@@ -246,6 +246,7 @@ function content_from_post(array $post, array $current): array
         'stores' => [
             'apple_url' => safe_url($stores['apple_url'] ?? ''),
             'google_url' => safe_url($stores['google_url'] ?? ''),
+            'chrome_url' => safe_url($stores['chrome_url'] ?? ''),
         ],
         'how' => [
             'title' => post_text($how, 'title', 120),

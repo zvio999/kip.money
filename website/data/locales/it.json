@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Tutti i diritti riservati.",
     "language": "Lingua",
-    "home": "home kip"
+    "home": "home kip",
+    "available_in": "Disponibile su",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — il cold wallet con cui paghi con un tocco",
@@ -75,11 +77,21 @@
     "title": "Dentro l'app",
     "subtitle": "Scura, calma e veloce da leggere — ogni schermata è fatta per una mano sola.",
     "items": [
-      { "caption": "Crea o importa un wallet" },
-      { "caption": "Cassaforte sigillata con il tuo PIN" },
-      { "caption": "Saldo, tocco e indirizzo della cassaforte" },
-      { "caption": "Digita l'importo da ricevere" },
-      { "caption": "Accosta i telefoni per pagare" }
+      {
+        "caption": "Crea o importa un wallet"
+      },
+      {
+        "caption": "Cassaforte sigillata con il tuo PIN"
+      },
+      {
+        "caption": "Saldo, tocco e indirizzo della cassaforte"
+      },
+      {
+        "caption": "Digita l'importo da ricevere"
+      },
+      {
+        "caption": "Accosta i telefoni per pagare"
+      }
     ]
   },
   "about": {

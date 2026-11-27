@@ -20,6 +20,8 @@
     "twitter": "X (Twitter)",
     "rights": "All rights reserved.",
     "language": "Language",
-    "home": "kip home"
+    "home": "kip home",
+    "available_in": "Available in the",
+    "chrome_web_store": "Chrome Web Store"
   }
 }

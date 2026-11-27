@@ -517,6 +517,10 @@ a.badge:active {
   color: var(--gold);
 }
 
+.badge-icon--chrome {
+  --icon: url('../img/icon-chrome.svg');
+}
+
 .badge-text {
   display: flex;
   flex-direction: column;

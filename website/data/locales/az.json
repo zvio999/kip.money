@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Bütün hüquqlar qorunur.",
     "language": "Dil",
-    "home": "kip ana səhifə"
+    "home": "kip ana səhifə",
+    "available_in": "Mövcuddur",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — bir toxunuşla ödədiyin soyuq pulqabı",
@@ -75,11 +77,21 @@
     "title": "Tətbiqin içində",
     "subtitle": "Tünd, sakit və tez oxunur — hər ekran bir əllə istifadə üçündür.",
     "items": [
-      { "caption": "Pulqabı yarat və ya gətir" },
-      { "caption": "Seyf PIN-inlə möhürlənib" },
-      { "caption": "Balans, toxunuş və seyf ünvanı" },
-      { "caption": "Alınacaq məbləği yaz" },
-      { "caption": "Ödəmək üçün telefonları tut" }
+      {
+        "caption": "Pulqabı yarat və ya gətir"
+      },
+      {
+        "caption": "Seyf PIN-inlə möhürlənib"
+      },
+      {
+        "caption": "Balans, toxunuş və seyf ünvanı"
+      },
+      {
+        "caption": "Alınacaq məbləği yaz"
+      },
+      {
+        "caption": "Ödəmək üçün telefonları tut"
+      }
     ]
   },
   "about": {

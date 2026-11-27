@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Todos los derechos reservados.",
     "language": "Idioma",
-    "home": "inicio de kip"
+    "home": "inicio de kip",
+    "available_in": "Disponible en",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — la cold wallet con la que pagas de un toque",
@@ -75,11 +77,21 @@
     "title": "Dentro de la app",
     "subtitle": "Oscura, calmada y rápida de leer — cada pantalla está hecha para una mano.",
     "items": [
-      { "caption": "Crea o importa una cartera" },
-      { "caption": "Bóveda sellada con tu PIN" },
-      { "caption": "Saldo, toque y dirección de la bóveda" },
-      { "caption": "Escribe el importe a recibir" },
-      { "caption": "Junta los teléfonos para pagar" }
+      {
+        "caption": "Crea o importa una cartera"
+      },
+      {
+        "caption": "Bóveda sellada con tu PIN"
+      },
+      {
+        "caption": "Saldo, toque y dirección de la bóveda"
+      },
+      {
+        "caption": "Escribe el importe a recibir"
+      },
+      {
+        "caption": "Junta los teléfonos para pagar"
+      }
     ]
   },
   "about": {

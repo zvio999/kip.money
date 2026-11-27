@@ -20,7 +20,8 @@
   },
   "stores": {
     "apple_url": "",
-    "google_url": ""
+    "google_url": "",
+    "chrome_url": "https://chromewebstore.google.com/detail/Kip%20Cold%20Wallet/gicoigdmpcjkpbknopbkbpkaoampdelc"
   },
   "how": {
     "title": "A payment is one tap",

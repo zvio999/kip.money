@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Tous droits réservés.",
     "language": "Langue",
-    "home": "accueil kip"
+    "home": "accueil kip",
+    "available_in": "Disponible sur",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — le cold wallet avec lequel on paie d'une tape",
@@ -75,11 +77,21 @@
     "title": "Dans l'application",
     "subtitle": "Sombre, calme et rapide à lire — chaque écran est fait pour une seule main.",
     "items": [
-      { "caption": "Créer ou importer un portefeuille" },
-      { "caption": "Coffre scellé avec votre PIN" },
-      { "caption": "Solde, tape et adresse du coffre" },
-      { "caption": "Saisir le montant à recevoir" },
-      { "caption": "Approcher les téléphones pour payer" }
+      {
+        "caption": "Créer ou importer un portefeuille"
+      },
+      {
+        "caption": "Coffre scellé avec votre PIN"
+      },
+      {
+        "caption": "Solde, tape et adresse du coffre"
+      },
+      {
+        "caption": "Saisir le montant à recevoir"
+      },
+      {
+        "caption": "Approcher les téléphones pour payer"
+      }
     ]
   },
   "about": {

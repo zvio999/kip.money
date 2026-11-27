@@ -11,6 +11,7 @@ $show = $c['sections'];
 $hero = $c['hero'];
 $apple = safe_url($c['stores']['apple_url'] ?? '');
 $google = safe_url($c['stores']['google_url'] ?? '');
+$chrome = safe_url($c['stores']['chrome_url'] ?? '');
 $contact = $c['contact'];
 $email = safe_email($contact['email'] ?? '');
 $telegram = safe_url($contact['telegram'] ?? '');
@@ -28,11 +29,12 @@ $nav = array_filter([
     return !empty($show[$key]);
 }, ARRAY_FILTER_USE_KEY);
 
-function store_badges(string $apple, string $google, array $ui): void
+function store_badges(string $apple, string $google, string $chrome, array $ui): void
 {
     $stores = [
         ['apple', $apple, $ui['download_on'], $ui['app_store']],
         ['googleplay', $google, $ui['get_it_on'], $ui['google_play']],
+        ['chrome', $chrome, $ui['available_in'], $ui['chrome_web_store']],
     ];
     echo '<div class="badges">';
     foreach ($stores as [$icon, $url, $small, $name]) {
@@ -72,7 +74,7 @@ header('Content-Type: text/html; charset=utf-8');
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="<?= e(locale_font_href($lang)) ?>">
-  <link rel="stylesheet" href="assets/css/site.css?v=2">
+  <link rel="stylesheet" href="assets/css/site.css?v=3">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -121,7 +123,7 @@ header('Content-Type: text/html; charset=utf-8');
           <p class="eyebrow" data-reveal><?= e($hero['eyebrow']) ?></p>
           <h1 class="hero-title" data-reveal style="--d:1"><?= e($hero['title']) ?></h1>
           <p class="hero-sub" data-reveal style="--d:2"><?= e($hero['subtitle']) ?></p>
-          <div data-reveal style="--d:3"><?php store_badges($apple, $google, $ui); ?></div>
+          <div data-reveal style="--d:3"><?php store_badges($apple, $google, $chrome, $ui); ?></div>
         </div>
 
         <div class="tap-stage" data-reveal style="--d:2" aria-hidden="true">
@@ -240,7 +242,7 @@ header('Content-Type: text/html; charset=utf-8');
           <img class="download-mark" src="assets/img/kip-icon.svg" alt="" width="88" height="88">
           <h2><?= e($c['download']['title']) ?></h2>
           <p><?= e($c['download']['text']) ?></p>
-          <?php store_badges($apple, $google, $ui); ?>
+          <?php store_badges($apple, $google, $chrome, $ui); ?>
         </div>
       </div>
     </section>

@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Բոլոր իրավունքները պաշտպանված են.",
     "language": "Լեզու",
-    "home": "kip գլխավոր"
+    "home": "kip գլխավոր",
+    "available_in": "Հասանելի է",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — սառը դրամապանակ, որով վճարում ես մեկ հպումով",

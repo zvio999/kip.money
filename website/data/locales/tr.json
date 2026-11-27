@@ -20,7 +20,9 @@
     "twitter": "X (Twitter)",
     "rights": "Tüm hakları saklıdır.",
     "language": "Dil",
-    "home": "kip ana sayfa"
+    "home": "kip ana sayfa",
+    "available_in": "İndir",
+    "chrome_web_store": "Chrome Web Store"
   },
   "site": {
     "title": "kip — bir dokunuşla ödediğin soğuk cüzdan",
@@ -75,11 +77,21 @@
     "title": "Uygulamanın içinde",
     "subtitle": "Koyu, sakin ve hızlı okunur — her ekran tek elle kullanım için.",
     "items": [
-      { "caption": "Cüzdan oluştur veya içe aktar" },
-      { "caption": "Kasa PIN'inle mühürlü" },
-      { "caption": "Bakiye, dokunuş ve kasa adresi" },
-      { "caption": "Alınacak tutarı yaz" },
-      { "caption": "Ödemek için telefonları birleştir" }
+      {
+        "caption": "Cüzdan oluştur veya içe aktar"
+      },
+      {
+        "caption": "Kasa PIN'inle mühürlü"
+      },
+      {
+        "caption": "Bakiye, dokunuş ve kasa adresi"
+      },
+      {
+        "caption": "Alınacak tutarı yaz"
+      },
+      {
+        "caption": "Ödemek için telefonları birleştir"
+      }
     ]
   },
   "about": {
