@@ -1,0 +1,18 @@
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "website/**"
+      - ".github/workflows/deploy-site.yml"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update kip.money from GitHub
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --header "X-Kip-Deploy-Token: ${{ secrets.KIP_DEPLOY_TOKEN }}" \
+            "https://kip.money/mkipw/deploy.php?target=site"
