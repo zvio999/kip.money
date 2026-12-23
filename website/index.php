@@ -261,6 +261,7 @@ header('Content-Type: text/html; charset=utf-8');
       </div>
       <address class="footer-contact">
         <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
         <?php if ($email !== ''): ?>
           <a href="mailto:<?= e($email) ?>"><?= e($email) ?></a>
         <?php endif; ?>

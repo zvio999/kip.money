@@ -263,6 +263,7 @@
       <address class="footer-contact">
         <a href="mailto:info@kip.money">info@kip.money</a>
         <a href="/privacy" aria-current="page">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
       </address>
     </div>
     <div class="container footer-base">
