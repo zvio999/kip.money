@@ -79,7 +79,6 @@
         <ul>
           <li>Wallet secrets in operating-system secure storage, plus public wallet profiles and addresses.</li>
           <li>App settings, selected networks, custom networks and tokens, saved address-book entries, transaction display data, and cached public configuration.</li>
-          <li>Your analytics choice and, only if you consent, a random installation identifier.</li>
         </ul>
 
         <h3>Information processed through network services</h3>
@@ -100,23 +99,22 @@
             permit data. They never include private keys or recovery phrases.
           </li>
           <li>
-            <strong>Optional usage statistics:</strong> Nothing is sent until you
-            choose <strong>Allow</strong>. If allowed, Kip may send a random
-            installation ID; app-open, wallet-created/imported, transaction
-            sent/failed, swap-completed, or dApp-connected events; platform, app
-            version, language, network, common token symbol, approximate USD value,
-            and a fixed error category. Custom token names, wallet or recipient
-            addresses, transaction hashes, free-text errors, keys, and recovery
-            phrases are excluded. Our server may add a two-letter country code
-            supplied by Cloudflare. You can turn statistics off in the app at any
-            time; doing so removes the installation ID from your device.
+            <strong>Aggregate service statistics:</strong> Kip apps contain no
+            analytics code and send no usage reports. Our server counts what it
+            already receives when a wallet connects to <code>kip.money</code>: the
+            visit, the two-letter country code supplied by Cloudflare, and the
+            platform type. To count a connection only once a day, it keeps a keyed
+            one-way code derived from the IP address, never the address itself, and
+            deletes that code after 31 days. We also total the gas we sponsor and
+            the service-fee payments visible on public blockchains (number and
+            approximate value), without storing wallet addresses in those statistics.
           </li>
           <li>
             <strong>Technical delivery data:</strong> Our hosting provider,
             Cloudflare, and third-party network services necessarily receive
             technical data such as your IP address, request time, and user agent to
-            deliver and protect their services. Kip does not attach an IP address to
-            its optional analytics record.
+            deliver and protect their services. Kip does not store IP addresses in
+            its statistics.
           </li>
         </ul>
       </section>
@@ -141,7 +139,7 @@
           <li>To sign transactions locally and broadcast only the signed transaction.</li>
           <li>To connect to dApps when you explicitly approve a WalletConnect session or request.</li>
           <li>To provide optional gas sponsorship, relaying, activation, and remote network configuration.</li>
-          <li>To secure, maintain, troubleshoot, and improve Kip, including through optional usage statistics when you consent.</li>
+          <li>To secure, maintain, troubleshoot, and improve Kip, including through aggregate service statistics.</li>
         </ul>
         <p>
           We do not sell or rent personal data, use it for third-party advertising,
@@ -197,10 +195,8 @@
             the app. Powerline cannot delete or recover secrets it never receives.
           </li>
           <li>
-            Turning optional statistics off removes the random analytics installation
-            ID and related analytics timing data from your device. Per-installation
-            analytics activity on our server is deleted after approximately 13
-            months; aggregated, non-identifying totals may be retained.
+            The one-way codes used to count connections are deleted after 31 days;
+            aggregated, non-identifying totals may be retained.
           </li>
           <li>
             Operational security logs may be retained by our hosting, Cloudflare, RPC,
