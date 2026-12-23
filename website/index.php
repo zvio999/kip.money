@@ -74,7 +74,7 @@ header('Content-Type: text/html; charset=utf-8');
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="<?= e(locale_font_href($lang)) ?>">
-  <link rel="stylesheet" href="assets/css/site.css?v=3">
+  <link rel="stylesheet" href="assets/css/site.css?v=4">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -260,6 +260,7 @@ header('Content-Type: text/html; charset=utf-8');
         <?php endif; ?>
       </div>
       <address class="footer-contact">
+        <a href="/privacy">Privacy Policy</a>
         <?php if ($email !== ''): ?>
           <a href="mailto:<?= e($email) ?>"><?= e($email) ?></a>
         <?php endif; ?>
