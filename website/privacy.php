@@ -61,7 +61,7 @@ require __DIR__ . '/includes/bootstrap.php';
     </a>
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: November 2026 — Applies to Kip Cold Wallet (iOS, Android &amp; Chrome Extension)</p>
+      <p class="updated">Effective date: December 2026 — Applies to Kip Cold Wallet (iOS, Android &amp; Chrome Extension)</p>
 
       <h2>1. Non-Custodial &amp; Zero Key Collection</h2>
       <p>Kip Cold Wallet is a self-custody cryptocurrency wallet. Your 12/24-word recovery phrase, private keys, and PIN are generated and encrypted strictly on your own device (using hardware keystore on mobile and WebCrypto PBKDF2 + AES-256-GCM inside <code>chrome.storage.local</code> in the Chrome Extension). Kip never transmits, stores, or has access to your seed phrase, private keys, or PIN.</p>
@@ -81,10 +81,21 @@ require __DIR__ . '/includes/bootstrap.php';
         <li><code>host_permissions (https://*/*)</code> &amp; content script: Injects the standard EIP-1193 / EIP-6963 Web3 provider (<code>window.kip</code>) so decentralized applications can detect Kip Wallet, and enables direct communication with public blockchain RPC endpoints.</li>
       </ul>
 
-      <h2>4. No Tracking, Analytics, or Data Sales</h2>
-      <p>We do not sell, rent, or monetize user data, browsing history, or personal information. We do not run third-party advertising SDKs inside the mobile wallet or Chrome Extension.</p>
+      <h2>4. Optional Anonymous Usage Statistics</h2>
+      <p>Kip asks before collecting usage statistics. Nothing is sent unless you tap <strong>Allow</strong>, the wallet works the same if you decline, and you can change your choice at any time in the menu.</p>
+      <p>When allowed, the wallet sends to <code>kip.money</code>:</p>
+      <ul>
+        <li>A random identifier created for this installation. It is not derived from, or linked to, any wallet address or key. Turning statistics off deletes it from your device.</li>
+        <li>The event: app opened, wallet created or imported, transaction sent or failed, or dApp connected.</li>
+        <li>Platform (extension, Android, or iOS), app version, and language.</li>
+        <li>For transactions and connections: the network name, a common token symbol, the approximate value in USD, and a short error code such as <code>rpc_timeout</code>.</li>
+      </ul>
+      <p>Our server adds a two-letter country code supplied by Cloudflare. Usage statistics never include recovery phrases, private keys, passwords or PINs, wallet or recipient addresses, transaction hashes, or IP addresses, and IP addresses are not stored with them. (As with any website, our hosting and Cloudflare may process IP addresses to deliver and protect the service.) Statistics are kept as totals; per-installation activity records are deleted after about 13 months. They are used only to improve Kip.</p>
 
-      <h2>5. Contact</h2>
+      <h2>5. No Advertising or Data Sales</h2>
+      <p>We do not sell, rent, or monetize user data, browsing history, or personal information. We do not track you across other apps or websites, and we do not run third-party advertising or analytics SDKs inside the mobile wallet or Chrome Extension.</p>
+
+      <h2>6. Contact</h2>
       <p>If you have questions about this Privacy Policy, contact us via <a href="https://kip.money">https://kip.money</a>.</p>
     </div>
   </div>
